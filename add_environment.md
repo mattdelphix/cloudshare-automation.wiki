@@ -26,3 +26,17 @@ add_environment
 ```
 add_environment --env_name "Test Env" --desc "Test env 1" --project "Delphix Core Managed Demos" --blueprint "Standard Demo - Core Datasources" --email "xxxxxx.xxxxxx@delphix.com"
 ```
+
+## Output
+### If okay
+```
+add_environment --env_name "Test Env" --desc "Test env 1" --project "Delphix Core Managed Demos" --blueprint "Standard Demo - Core Datasources" --email "xxxxxx.xxxxxx@delphix.com"
+Waiting for order to  CREATE  to complete for Environment  Test Env
+Action of  CREATE  for new Environment  Test Env  is completed! 
+```
+
+### If not okay
+add_environment --env_name "Test Env" --desc "Test env 1" --project "Delphix Core Managed Demos" --blueprint "Standard Demo - Core Datasources" --email "xxxxxx.xxxxxx@delphix.com"
+Environment creation failed!
+```
+
