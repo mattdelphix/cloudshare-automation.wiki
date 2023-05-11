@@ -46,4 +46,4 @@ VM - Oracle Mysql Target - present on Feature does not exist for this environmen
 
 
 ### Notes:
-If you have 2 or more features present on your Environment and choose to remove 1 of them that has dependencies on both Features only the non common VMs will be removed. The ones needed for the other remaining feature will be skipped.
+If you have 2 or more Features present on your Environment and choose to remove 1 of them that has dependencies on both Features only the non common VMs will be removed. The ones needed for the other remaining feature will be skipped.
