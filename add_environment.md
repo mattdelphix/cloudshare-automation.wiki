@@ -36,6 +36,7 @@ Action of  CREATE  for new Environment  Test Env  is completed!
 ```
 
 ### If not okay
+```
 add_environment --env_name "Test Env" --desc "Test env 1" --project "Delphix Core Managed Demos" --blueprint "Standard Demo - Core Datasources" --email "xxxxxx.xxxxxx@delphix.com"
 Environment creation failed!
 ```
